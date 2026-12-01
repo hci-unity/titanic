@@ -109,7 +109,7 @@ class TitanicLauncher : Form
         {
             File.WriteAllText(SettingsPath,
                 "# Titanic VR settings. Edit, save, then start the .exe (or use Titanic Launcher.exe).\n\n" +
-                "# vr (Quest headset + controllers) or pc (keyboard + mouse; the mirror shows a stand-in, not Jack/Rose)\n" +
+                "# vr (Quest headset + controllers) or pc (keyboard + mouse, no headset)\n" +
                 "mode = " + chosen["mode"] + "\n\n" +
                 "# jack or rose\n" +
                 "character = " + chosen["character"] + "\n\n" +
